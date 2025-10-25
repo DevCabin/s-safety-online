@@ -1,5 +1,27 @@
 # Next Steps to Bring S Safety Online to a Working V1 MVP
 
+**Status: v0.1.5 - CORE MVP FUNCTIONAL** ✅ Completed: Pre-AI spam filter, progressive UI, LM Studio integration, 25+ pattern recognition
+**Priority: FALSE NEGATIVE IMPROVEMENT** 🔴 Next: Enhance detection of scams that slip through current filters
+
+## IMMEDIATE NEXT TASK: Improve Detection of Hidden Threats
+**False Negative Detection Enhancement** - Attacks slipping through current pattern matching
+
+### Attack Vectors to Add:
+- **Obfuscated Malicious Links**: Base64 encoded, unicode domains, fragment identifiers
+- **Social Engineering Bypass**: Indirect financial requests ("help me"), authority impersonation without overt claims
+- **Multi-Language Attacks**: Non-English scams targeting specific communities
+- **Contextual Business Email Compromise**: Fake invoices, payment verification from trusted brands
+- **Advanced Phishing Techniques**: Zero-day attack patterns, emotional manipulation without urgency
+
+### Implementation Plan:
+1. **Expand Pattern Database**: 50+ new scam signatures in pre-AI filter
+2. **AI Prompt Refinement**: Better guidance for nuanced threat detection
+3. **Context Awareness**: Learn from successful detections to improve miss rates
+4. **Cross-Referencing**: Compare against known safe senders and trusted domains
+5. **Confidence Threshold Tuning**: Adjust scoring to catch more borderline cases
+
+---
+
 This roadmap outlines the phased development plan to deliver a minimum viable product (V1) of the S Safety Online application. V1 focuses on core AI-powered email safety analysis via a simple paste input method, with color-coded verdicts and basic actions, targeting accessibility for seniors. Monetization begins with basic tier limits.
 
 ## Phase 0: Design-First Usability Planning (1 week)
